@@ -14,7 +14,9 @@
 
 #define CAAM_KEYGEN_APP		"/usr/bin/caam-keygen"
 #define CAAM_KEYGEN_IMPORT	"import"
+#ifndef KEY_LOCATION
 #define KEY_LOCATION		"/data/caam/"
+#endif
 #define KEY_NAME		"black_key"
 #define IV_LEN			16
 #define BLOCK_SIZE		16

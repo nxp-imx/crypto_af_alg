@@ -1,7 +1,9 @@
 OBJS = caam-crypt.o caam-crypt-perf.o
 TARGET = caam-crypt
+KEY_LOCATION ?= /data/caam/
 
 CFLAGS += -Wall -Werror
+CFLAGS += -DKEY_LOCATION="\"$(KEY_LOCATION)\""
 LFLAGS += -L -lcrypto
 
 PREFIX ?= /usr

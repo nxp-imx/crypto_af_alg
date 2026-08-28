@@ -54,6 +54,13 @@ Setup the environment for cross compilation using the toolchain previously prepa
   $ make
 ```
 
+- One can build the caam-crypt user space application and set the location for imported keys:
+
+```
+  $ make KEY_LOCATION=/data/caam/keys/
+```
+If KEY_LOCATION is not specified, the keys are imported into the default KEY_LOCATION, which is /data/caam/.
+
 # 6. Usage
 After the device successfully boots with the previously generated image,
 caam-crypt can be used to encrypt/decrypt a plain/encrypted data stored in a file
@@ -108,6 +115,7 @@ where:
 - direction - It can be enc, dec or hash.
 - no. of sec - Time for which performance need to be measured.
 - myblob - generated black key blob. caam-keygen application will import a black key from black blob. this black key will be used by CAAM for encryption/decryption.
+  NOTE: the black key will be extracted from the black blob and placed into KEY_LOCATION
 - AES-256-CBC - currently the only supported symmetric algorithm used for encryption/decryption operation.
 		NOTE:- User has to make sure that algorithm used for encryption/decryption should be same.
 - encrypted_file - Encrypted data stored in a file.
