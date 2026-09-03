@@ -2,23 +2,23 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
-    "created": "2025-11-12T06:49:04Z",
+    "created": "2026-08-25T03:27:11Z",
     "creators": [
       "Organization: NXP"
     ],
-    "licenseListVersion": "3.20"
+    "licenseListVersion": "3.28"
   },
-  "name": "crypto-af-alg-LF_6.12.49_2.2.0",
+  "name": "crypto-af-alg-lf-6.18.37-2.1.0",
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://nxp.com/spdx/d8e506d9-7915-49e8-a291-c6ddfb9dba6e",
+  "documentNamespace": "https://nxp.com/spdx/7666d85a-a4d1-40c7-a866-d8421ed4878b",
   "packages": [
     {
-      "SPDXID": "SPDXRef-package-d8e506d9-7915-49e8-a291-c6ddfb9dba6e",
+      "SPDXID": "SPDXRef-package-7666d85a-a4d1-40c7-a866-d8421ed4878b",
       "name": "crypto-af-alg",
-      "versionInfo": "LF_6.12.49_2.2.0",
-      "licenseConcluded": "(BSD-3-Clause)",
-      "licenseDeclared": "(BSD-3-Clause)",
-      "downloadLocation": "https://github.com/nxp-imx/crypto_af_alg.git -b lf-6.12.49-2.2.0",
+      "versionInfo": "lf-6.18.37-2.1.0",
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "downloadLocation": "https://github.com/nxp-imx/crypto_af_alg.git -b lf-6.18.37-2.1.0",
       "originator": "Organization: NXP",
       "supplier": "NOASSERTION",
       "externalRefs": [],
@@ -29,7 +29,7 @@
     {
       "spdxElementId": "SPDXRef-DOCUMENT",
       "relationshipType": "DESCRIBES",
-      "relatedSpdxElement": "SPDXRef-package-d8e506d9-7915-49e8-a291-c6ddfb9dba6e"
+      "relatedSpdxElement": "SPDXRef-package-7666d85a-a4d1-40c7-a866-d8421ed4878b"
     }
   ]
 }
